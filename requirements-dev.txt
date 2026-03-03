@@ -1,0 +1,19 @@
+# Dependências de Desenvolvimento
+
+# Do arquivo requirements.txt
+discord.py
+feedparser
+aiohttp
+python-dotenv
+google-cloud-translate
+requests
+schedule
+beautifulsoup4
+
+# Ferramentas de Desenvolvimento
+pytest
+black
+flake8
+pylint
+mypy
+isort

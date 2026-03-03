@@ -1,0 +1,171 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║           🚀 BOT DISCORD DE NOTÍCIAS DE ESPAÇO - COMEÇAR AQUI 🌌            ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Parabéns! Seu bot foi criado com sucesso! 🎉
+
+Este arquivo está aqui para guiá-lo pelo próximo passo.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⭐ COMECE AQUI (escolha uma):
+
+1️⃣  EU SOU INICIANTE E QUERO COMEÇAR RÁPIDO
+    👉 Abra o arquivo: QUICK_START.md
+    ⏱️  Tempo: ~5 minutos para estar rodando
+
+2️⃣  EU QUERO ENTENDER TUDO ANTES DE COMEÇAR
+    👉 Abra o arquivo: README.md
+    ⏱️  Tempo: ~15 minutos leitura completa
+
+3️⃣  QUERO VER TUDO DE UMA VEZ
+    👉 Abra o arquivo: INDEX.md
+    📊 Mapa completo do projeto
+
+4️⃣  JÁ TENHO PROBLEMAS E PRECISO DE AJUDA
+    👉 Abra o arquivo: TROUBLESHOOTING.md
+    🔧 Solução de problemas
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 OS 3 PASSOS MAIS IMPORTANTES:
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│  PASSO 1: Copiar o arquivo de configuração                                │
+│  ─────────────────────────────────────────                                 │
+│  • Windows: copy .env.example .env                                         │
+│  • Linux/Mac: cp .env.example .env                                         │
+│                                                                             │
+│  DEPOIS: Abra o arquivo ".env" no editor e preencha:                      │
+│  ─────                                                                      │
+│  • DISCORD_TOKEN = (seu token do bot Discord)                             │
+│  • CHANNEL_ID_NOTICIAS = (ID do canal para notícias)                      │
+│  • CHANNEL_ID_IOTD = (ID do canal para foto do dia)                       │
+│                                                                             │
+│  PASSO 2: Instalar dependências                                           │
+│  ───────────────────────────────                                          │
+│  • Abra CMD/Terminal nesta pasta                                          │
+│  • Execute: pip install -r requirements.txt                               │
+│                                                                             │
+│  PASSO 3: Executar o bot                                                 │
+│  ───────────────────────────                                              │
+│  • Execute: python main.py                                                │
+│  • Ou duplo clique em: iniciar.bat (Windows)                              │
+│  • Ou execute: ./iniciar.sh (Linux/Mac)                                   │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📁 ARQUIVOS PRINCIPAIS:
+
+DOCUMENTAÇÃO:
+├─ INDEX.md ..................... Mapa completo do projeto
+├─ QUICK_START.md ............... Guia em 5 passos (COMECE AQUI!)
+├─ README.md .................... Documentação completa
+├─ TROUBLESHOOTING.md ........... Solução de problemas
+├─ DEPLOYMENT.md ................ Como deixar rodando 24/7
+└─ ADVANCED_CONFIG.md ........... Customizações avançadas
+
+CÓDIGO:
+├─ main.py ...................... ⭐ BOT PRINCIPAL (EXECUTE ESTE)
+├─ config.py .................... Configurações
+├─ rss_fetcher.py ............... Parser de RSS
+├─ translator.py ................ Tradução automática
+└─ sent_tracker.py .............. Rastreador de notícias
+
+CONFIGURAÇÃO:
+├─ .env.example ................. Exemplo de configuração (COPIE PARA .env!)
+├─ .env ......................... Sua configuração (CRIAR!)
+├─ requirements.txt ............. Dependências Python
+└─ .gitignore ................... Configuração do Git
+
+FERRAMENTAS:
+├─ iniciar.bat .................. Script para Windows
+├─ iniciar.sh ................... Script para Linux/Mac
+└─ test_components.py ........... Teste os componentes
+
+═══════════════════════════════════════════════════════════════════════════════
+
+⚡ ATALHO RÁPIDO (Windows com Python 3+ instalado):
+
+1. Abra CMD neste diretório
+2. Execute esses comandos:
+
+   copy .env.example .env
+   pip install -r requirements.txt
+   python main.py
+
+3. Edite o arquivo .env durante a execução com seus dados
+
+═══════════════════════════════════════════════════════════════════════════════
+
+❓ PERGUNTAS FREQUENTES:
+
+P: Onde faço para conseguir o Discord Token?
+R: Veja "COMO OBTER O TOKEN DO BOT" em QUICK_START.md
+
+P: Como saber meu ID do canal Discord?
+R: Veja "COMO OBTER IDs DOS CANAIS" em QUICK_START.md
+
+P: Python não está instalado, o que faço?
+R: Baixe de https://www.python.org/ (marque "Add Python to PATH")
+
+P: Tem erro "Token não configurado"?
+R: Verifique se preencheu DISCORD_TOKEN no arquivo .env
+
+P: Preciso Python 3? Qual versão?
+R: Sim, recomendado Python 3.8+ (mas 3.11+ é ideal)
+
+P: Posso deixar rodando 24/7?
+R: Sim! Leia DEPLOYMENT.md para instruções
+
+P: Consigo customizar os feeds?
+R: Sim! Veja ADVANCED_CONFIG.md
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ RESUMO DO QUE SEU BOT FAZ:
+
+🔍 MONITORA: 5 feeds RSS de notícias de espaço
+   • NASA IOTD (Imagem do Dia)
+   • NASA Notícias Gerais
+   • Space.com
+   • Space Today Brasil
+   • NASA JPL
+
+⏰ FREQUÊNCIA: Verifica cada 1 hora automaticamente
+
+📝 TRADUZ: Mensagens para português automaticamente
+
+📨 ENVIA: Para Discord em embeds bonitos
+
+🛡️ EVITA: Duplicatas com sistema de rastreamento
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🆘 NECESSITA AJUDA?
+
+Problema                          Veja arquivo
+──────────────────────────────────────────────────────
+Token não está funcionando        TROUBLESHOOTING.md
+Bot não responde                  TROUBLESHOOTING.md
+Canal não encontrado              TROUBLESHOOTING.md
+Nenhuma notícia é enviada         TROUBLESHOOTING.md
+Tradução não funciona             TROUBLESHOOTING.md
+Qualquer outro erro               TROUBLESHOOTING.md
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 PRÓXIMO PASSO:
+
+👉 Abra QUICK_START.md ou README.md agora mesmo!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Boa sorte! Seu bot de notícias de espaço está pronto para voar! 🌌✨
+
+═══════════════════════════════════════════════════════════════════════════════
